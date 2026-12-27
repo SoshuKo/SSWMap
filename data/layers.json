@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "coordinateSystem": {
     "type": "image-pixels",
     "width": 5000,
@@ -14,7 +14,6 @@
       "countryId": "01",
       "level": 1,
       "kind": "県",
-      "image": "assets/01/prefectures.png",
       "sourceSize": [
         3000,
         2500
@@ -37,10 +36,13 @@
       ],
       "minScreenWidth": 180,
       "alignment": {
-        "method": "affine fit to exact national color mask, downsampled source",
+        "method": "source color segmentation, affine registration, complete partition of exact national pixel mask, shared-boundary simplification",
         "iouApprox": 0.9256,
         "targetCoverageApprox": 0.9419,
-        "status": "provisional"
+        "status": "provisional",
+        "geometryCoverage": 1,
+        "worldCountryPixels": 4701,
+        "note": "Source coastline mismatch is reconciled by nearest known region assignment; coast and islands require review."
       },
       "regions": [
         {
@@ -148,7 +150,11 @@
           "name": "アシェンヴァ県",
           "color": "#87EB7F"
         }
-      ]
+      ],
+      "sourceImage": "assets/01/prefectures.png",
+      "geometry": "data/01/prefectures.geometry.json",
+      "geometryType": "svg-paths",
+      "minLabelScreenWidth": 340
     }
   ]
 }
