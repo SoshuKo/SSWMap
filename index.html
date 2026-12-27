@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>SSWMap | 亜空世界地図</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div><h1>SSWMap</h1><span class="sub">亜空世界統合地図</span></div><button id="togglePanel" aria-controls="panel" aria-expanded="true">国家・県</button></header>
+<main><section id="map" aria-label="亜空世界地図"><canvas id="canvas" tabindex="0" aria-label="地図。矢印キーで移動、プラス・マイナスで拡大縮小、Homeで全世界。"></canvas><div class="controls"><button id="plus" aria-label="拡大">＋</button><button id="minus" aria-label="縮小">−</button><button id="reset">全世界</button><button id="mode" aria-pressed="false">国家のみ</button></div><div id="status" role="status">地図を読み込み中…</div><div id="scale"></div></section>
+<aside id="panel"><h2>国家・行政区分</h2><label for="country">国家を選択</label><select id="country"><option value="">全世界</option></select><div id="info" aria-live="polite">地図上の国家を選択してください。</div><h3 id="regionTitle">行政区分</h3><div id="regions"></div><p class="hint">拡大すると整備済みの県境が表示されます。ドラッグ・ピンチ・スクロールで操作できます。県未整備の国は国色のままです。</p><a href="WORKLOG.md">作業台帳</a></aside></main>
+<script type="module" src="app.js"></script></body></html>

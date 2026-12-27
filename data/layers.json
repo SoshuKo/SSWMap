@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "coordinateSystem": {
+    "type": "image-pixels",
+    "width": 5000,
+    "height": 2500,
+    "origin": "top-left",
+    "xDirection": "right",
+    "yDirection": "down",
+    "worldImage": "assets/world.png"
+  },
+  "layers": [
+    {
+      "countryId": "01",
+      "level": 1,
+      "kind": "県",
+      "image": "assets/01/prefectures.png",
+      "sourceSize": [
+        3000,
+        2500
+      ],
+      "source": "https://drive.google.com/file/d/1G1w-6DbxuMFMbXbcdIkzCHL8b6PDyypj/view",
+      "sourceName": "IMG_2637.PNG",
+      "transform": [
+        0.0563432603,
+        -0.000101231641,
+        -0.000244254673,
+        0.0291526071,
+        2972.99129,
+        399.673915
+      ],
+      "worldBounds": [
+        2988,
+        403,
+        139,
+        69
+      ],
+      "minScreenWidth": 180,
+      "alignment": {
+        "method": "affine fit to exact national color mask, downsampled source",
+        "iouApprox": 0.9256,
+        "targetCoverageApprox": 0.9419,
+        "status": "provisional"
+      },
+      "regions": [
+        {
+          "id": "01-01",
+          "name": "プロヴェム県",
+          "color": "#EDB28C"
+        },
+        {
+          "id": "01-02",
+          "name": "ブデュラ県",
+          "color": "#7BE09A"
+        },
+        {
+          "id": "01-03",
+          "name": "ポリジャ県",
+          "color": "#97ACD8"
+        },
+        {
+          "id": "01-04",
+          "name": "ペデュラスオン県",
+          "color": "#77D8C5"
+        },
+        {
+          "id": "01-05",
+          "name": "シャグダナ県",
+          "color": "#E89CA3"
+        },
+        {
+          "id": "01-06",
+          "name": "ヴァギュート県",
+          "color": "#FFA1EE"
+        },
+        {
+          "id": "01-07",
+          "name": "メルカーレ県",
+          "color": "#F0B6C8"
+        },
+        {
+          "id": "01-08",
+          "name": "ドヴィッチェル県",
+          "color": "#75E89E"
+        },
+        {
+          "id": "01-09",
+          "name": "レーワ県",
+          "color": "#AAAAE8"
+        },
+        {
+          "id": "01-10",
+          "name": "ヒェーヴィル県",
+          "color": "#8BEB8F"
+        },
+        {
+          "id": "01-11",
+          "name": "マリエーラ県",
+          "color": "#F4FF9E"
+        },
+        {
+          "id": "01-12",
+          "name": "ナクサアーム県",
+          "color": "#A3B6F0"
+        },
+        {
+          "id": "01-13",
+          "name": "カドゥメラ県",
+          "color": "#E5C198"
+        },
+        {
+          "id": "01-14",
+          "name": "マルアラム県",
+          "color": "#D4DE97"
+        },
+        {
+          "id": "01-15",
+          "name": "ラムンセル県",
+          "color": "#B3C1D8"
+        },
+        {
+          "id": "01-16",
+          "name": "ルンジェルグ県",
+          "color": "#DF7973"
+        },
+        {
+          "id": "01-17",
+          "name": "ティレッセル県",
+          "color": "#CE7FEB"
+        },
+        {
+          "id": "01-18",
+          "name": "カルダリム県",
+          "color": "#CD9C68"
+        },
+        {
+          "id": "01-19",
+          "name": "サドゥケーブ県",
+          "color": "#C3EB7F"
+        },
+        {
+          "id": "01-20",
+          "name": "ゴーゲェル県",
+          "color": "#7A8CCD"
+        },
+        {
+          "id": "01-21",
+          "name": "アシェンヴァ県",
+          "color": "#87EB7F"
+        }
+      ]
+    }
+  ]
+}
